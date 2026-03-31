@@ -1,0 +1,52 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "java (buildArtifact)",
+			"mainClass": "ugr.research.App",
+			"targetPath": "${workspaceFolder}/${workspaceFolderBasename}.jar",
+			"elements": [
+				"${compileOutput}",
+				"${dependencies}"
+			],
+			"problemMatcher": [],
+			"label": "java (buildArtifact): overtourism_abm"
+		},
+		{
+			"label": "Build Overtourism ABM based on social segregation project",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+			  "/c",
+			  " mvn clean && mvn clean install && mvn clean package && cd .."
+			],
+			"group": {
+			  "kind": "build",
+			  "isDefault": true
+			},
+			"presentation": {
+			  "reveal": "always",
+			  "panel": "shared"
+			},
+			"problemMatcher": []
+		}, 
+		{
+			"label": "Install and configure GMU Mason dependency",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				" mvn install:install-file -Dfile=./libraries/mason.17.jar -DgroupId=cs.gmu.edu.eclab -DartifactId=mason -Dversion=20 -Dpackaging=jar "
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"reveal": "always",
+				"panel": "shared"
+			}, 
+			"problemMatcher": [],
+		}
+	]
+}
