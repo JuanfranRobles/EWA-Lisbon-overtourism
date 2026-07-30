@@ -1,4 +1,4 @@
-# Tourism gentrification and resident displacement in cities: a data-driven spatial agent-based model
+# A data-driven calibrated agent-based model of residential displacement under touristification
 
 This repository contains the code of the agent-based model framework used to study the dynamics of overtourism and its impact on social segregation in the Lisbon city municipality. This model simulates the complex interactions between residents, tourists, and property owners, focusing on how short-term rental accommodations and economic factors affect long-term housing availability and social patterns.
 
